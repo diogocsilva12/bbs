@@ -1,0 +1,8 @@
+reaction,plain_max_100,loopless_max_100,plain_equals_loopless,group
+EX_meoh_e,1.2301588711955175e-06,1.230158871195535e-06,True,bounded_free
+PFK,0.6794193983128088,0.6794193983130037,True,bounded_free
+FBA,0.6794193983127643,0.6794193983130037,True,bounded_free
+PYK,1000.0,0.6841631619446866,False,loop_driven
+ICDHyr,1000.0,1000.0,True,unbounded
+AKGDH,999.9187159235028,1.3391192616417815,False,loop_driven
+MDH,1000.0,1000.0,True,unbounded

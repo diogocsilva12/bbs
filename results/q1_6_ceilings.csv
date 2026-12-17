@@ -1,0 +1,5 @@
+case,min_growth,loopless,actinorhodin_flux
+growth_free_plain,0.0,False,0.11350943396226425
+growth_free_loopless,0.0,True,0.11350943396226518
+10pct_wt_plain,0.007461714494432909,False,0.10224787886721584
+10pct_wt_loopless,0.007461714494432909,True,0.102247878867216

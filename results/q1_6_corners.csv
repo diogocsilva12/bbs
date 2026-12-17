@@ -1,0 +1,5 @@
+corner,growth_rate,actinorhodin_flux
+growth_at_act_flux_0,0.07461714496807742,0.0
+max_act_flux_at_growth_0,0.0,0.11350943396226389
+act_flux_at_wt_growth,0.07461714494432908,-2.7398722645906353e-15
+growth_at_max_act_flux,0.0,0.11350943396226411

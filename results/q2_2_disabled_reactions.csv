@@ -1,0 +1,71 @@
+reaction_id,reaction_name,gene_rule,lb_before,ub_before,lb_after,ub_after
+ACTS1,Malonyl-CoA-ACP transacylase (actinorhodin ACP),SCO5089,-1000.0,1000.0,0.0,0.0
+ACTS10,actIII ketoacyl reductase,SCO5086,0.0,1000.0,0.0,0.0
+ACTS11,actVII aromatase,SCO5090,0.0,1000.0,0.0,0.0
+ACTS12,actIV cyclase,SCO5091,0.0,1000.0,0.0,0.0
+ACTS13,hydroxylacyl-CoA dehydrogenase,SCO5072,0.0,1000.0,0.0,0.0
+ACTS14,actVI dehydratase,SCO5071 or SCO5072 or SCO5074,0.0,1000.0,0.0,0.0
+ACTS16,actVA-5/actVB monooxygenase,(SCO5080 and SCO5092) or SCO5081,0.0,1000.0,0.0,0.0
+ACTS16b,R09314,SCO5080,0.0,1000.0,0.0,0.0
+ACTS17,R09312,SCO5080 and SCO5092,0.0,1000.0,0.0,0.0
+ACTS18,"dihydrokalafungin-dihydroquinone,FMNH2:oxygen oxidoreductase (hydroxylating)",SCO5080,-1000.0,1000.0,0.0,0.0
+ACTS2,polyketide chain elongation 1,SCO5087 and SCO5088,0.0,1000.0,0.0,0.0
+ACTS3,polyketide chain elongation 2,SCO5087 and SCO5088,0.0,1000.0,0.0,0.0
+ACTS4,polyketide chain elongation 3,SCO5087 and SCO5088,0.0,1000.0,0.0,0.0
+ACTS5,polyketide chain elongation 4,SCO5087 and SCO5088,0.0,1000.0,0.0,0.0
+ACTS6,polyketide chain elongation 5,SCO5087 and SCO5088,0.0,1000.0,0.0,0.0
+ACTS7,polyketide chain elongation 6,SCO5087 and SCO5088,0.0,1000.0,0.0,0.0
+ACTS8,polyketide chain elongation 7,SCO5087 and SCO5088,0.0,1000.0,0.0,0.0
+ACTS9,actI cyclase,SCO5087 and SCO5088,0.0,1000.0,0.0,0.0
+ATNS_nh4,chorismate pyruvate-lyase (amino-accepting; anthranilate-forming),SCO3213 and (SCO3214 or SCO2043),0.0,1000.0,0.0,0.0
+CDAS1,Malonyl-CoA-ACP transacylase (calcium-dependent antibiotics ACP),SCO2387 and SCO3249,-1000.0,1000.0,0.0,0.0
+CDAS11,acyl-CoA dehydrogenase (hexanoyl-CoA),SCO3247,0.0,1000.0,0.0,0.0
+CDAS12,hexenoyl-CoA monooxygenase,SCO3245,0.0,1000.0,0.0,0.0
+CDAS13,4-hydroxymandelate synthase,SCO3229,0.0,1000.0,0.0,0.0
+CDAS14a,4-hydroxymandelate oxidase,SCO3228,0.0,1000.0,0.0,0.0
+CDAS14b,4-hydroxymandelate oxidase,SCO3228,0.0,1000.0,0.0,0.0
+CDAS15,4-hydroxyphenylglycine aminotransferase,SCO3227,-1000.0,1000.0,0.0,0.0
+CDAS16,glutamate-3-methyltransferase,SCO3215,0.0,1000.0,0.0,0.0
+CDAS17,calcium-dependent antibiotics non-ribosomal peptide synthetase,SCO3230 and SCO3231 and SCO3232,0.0,1000.0,0.0,0.0
+CDAS18,asparagine oxygenase (calcium-dependent antibiotics),SCO3236,0.0,1000.0,0.0,0.0
+CDAS19,3-hydroxyasparagine phosphotransferase (calcium-dependent antibiotics),SCO3234,0.0,1000.0,0.0,0.0
+CDAS2,beta-ketoacyl-ACP synthase (2) (calcium-dependent antibiotics ACP),(SCO3246 or SCO1271 or SCO2388 or SCO6564 or SCO6826 or SCP1233B) and SCO3249,0.0,1000.0,0.0,0.0
+CHIRAISO,R09307,SCO5072,-1000.0,1000.0,0.0,0.0
+CPKS1,CpkA initiation,SCO6275,0.0,1000.0,0.0,0.0
+CPKS2,CpkB polyketide elongation 1,SCO6274,0.0,1000.0,0.0,0.0
+CPKS3,CpkC polyketide elongation 2 and thioester reductase,SCO6273,0.0,1000.0,0.0,0.0
+CPKS4a,CpkG transaminase (with L-Ala),SCO6279,0.0,1000.0,0.0,0.0
+CPKS4b,CpkG transaminase (with L-Glu),SCO6279,0.0,1000.0,0.0,0.0
+MALCOAMT,malonyl-CoA:malonamoyl-[acyl-carrier protein] malonyltransferase,SCO5087 and SCO5088,-1000.0,1000.0,0.0,0.0
+NAACPHYD,R09269,SCO5087 or SCO5088,-1000.0,1000.0,0.0,0.0
+PCPSredO,peptidyl-carrier protein synthase (redO),SCO5883,0.0,1000.0,0.0,0.0
+PKBBS,R06643,SCO5087 and SCO5088,-1000.0,1000.0,0.0,0.0
+PRODSYN,R11662,SCO5896,0.0,1000.0,0.0,0.0
+REDS1,Malonyl-CoA-ACP transacylase (undecylprodigiosin ACP (redQ)),SCO2387 and SCO5887,-1000.0,1000.0,0.0,0.0
+REDS10,3-oxoacyl-[acyl-carrier-protein] synthase (n-C8:0),SCO5886,0.0,1000.0,0.0,0.0
+REDS14,3-oxoacyl-[acyl-carrier-protein] synthase (n-C10:0),SCO5886,0.0,1000.0,0.0,0.0
+REDS18,3-oxoacyl-[acyl-carrier-protein] synthase (n-C12:0),SCO5886,0.0,1000.0,0.0,0.0
+REDS2,beta-ketoacyl-ACP synthase (2) (undecylprodigiosin ACP),SCO5888 and SCO5887,0.0,1000.0,0.0,0.0
+REDS22,dodecanoyl-redQ thioesterase,SCO5894,0.0,1000.0,0.0,0.0
+REDS23,acyl-[acyl-carrier-protein] synthetase  (n-C12:0),SCO5892,0.0,1000.0,0.0,0.0
+REDS24,dodecanoyl imtermediate transferase,SCO5892,0.0,1000.0,0.0,0.0
+REDS25,3-oxoacyl-[acyl-carrier-protein] synthase (n-C14:0),SCO5892,0.0,1000.0,0.0,0.0
+REDS26,glycine acyltransferase/alpha-oxoamine synthase,SCO5892,0.0,1000.0,0.0,0.0
+REDS27,2-undecyl-4-pyrrolinone reductase/dehydratase,SCO5893,0.0,1000.0,0.0,0.0
+REDS27b,"4-keto-2-undecylpyrroline, NADPH: oxidoreductase",SCO5893,0.0,1000.0,0.0,0.0
+REDS28,L-prolyladenylate synthase,SCO5891,0.0,1000.0,0.0,0.0
+REDS29,L-prolyladenylate-PCP transaminoacylase,SCO5889,0.0,1000.0,0.0,0.0
+REDS30,L-prolyl-RedO oxidase,SCO5879,0.0,1000.0,0.0,0.0
+REDS31,pyrrole-2-carboxyl intermediate transferase,SCO5878,0.0,1000.0,0.0,0.0
+REDS32,Malonyl-CoA-ACP transacylase (undecylprodigiosin ACP (redN)),SCO2387 and SCO5890,-1000.0,1000.0,0.0,0.0
+REDS33,beta-keto-beta-pyrrolyl-propanoyl-[acyl-carrier-protein] synthase,SCO5878 and SCO5890,0.0,1000.0,0.0,0.0
+REDS34,L-serine acyltransferase/alpha-oxoamine synthase,SCO5890,0.0,1000.0,0.0,0.0
+REDS35,"4-hydroxy-2,2'-bipyrrole-5-methanol methyltransferase",SCO5895,0.0,1000.0,0.0,0.0
+REDS35b,"4-hydroxy-2,2'-bipyrrole-5-methanal:NAD+ oxidoreductase",SCO5882,0.0,1000.0,0.0,0.0
+REDS37,undecylprodigiosin synthase,SCO5896,0.0,1000.0,0.0,0.0
+REDS6,3-oxoacyl-[acyl-carrier-protein] synthase (n-C6:0),SCO5886,0.0,1000.0,0.0,0.0
+SALOR,Salicylate 1-monooxygenase,SCO3245,0.0,1000.0,0.0,0.0
+SRUBSYN,SRUBSYN,SCO5897,0.0,1000.0,0.0,0.0
+ACTt,actinorhodin transport via facilitated transport,(SCO0423 or SCO0839 or SCO2454 or SCO2519 or SCO3166 or SCO5084 or SCO5502 or SCO5905 or SCO6091 or SCO6666 or SCO7077 or SCO7090) and SCO5083,0.0,1000.0,0.0,0.0
+CDAabc,calcium-dependent antibiotics 2b transport via ABC system,(SCO3223 and SCO3224) or SCO3235,0.0,1000.0,0.0,0.0
+CPKSt,Putative transmembrane efflux protein CpkF,SCO6278,0.0,1000.0,0.0,0.0

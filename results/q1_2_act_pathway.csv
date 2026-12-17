@@ -1,0 +1,5 @@
+reaction_id,reaction_string,gene_rule
+ACTdiff,act_c <=> act_e,SCO3190
+ACTabc,act_c + atp_c + h2o_c --> act_e + adp_c + h_c + pi_c,SCO0636 or SCO2463 or SCO2763 or SCO6683 or SCO6684 or SCO6295
+ACTt,act_c + 2.0 nad_c --> gact_e + 2.0 nadh_c,(SCO0423 or SCO0839 or SCO2454 or SCO2519 or SCO3166 or SCO5084 or SCO5502 or SCO5905 or SCO6091 or SCO6666 or SCO7077 or SCO7090) and SCO5083
+ACTS19,2.0 hdhk_c + nad_c --> act_c + h_c + nadh_c,

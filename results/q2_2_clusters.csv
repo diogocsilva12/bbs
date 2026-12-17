@@ -1,0 +1,5 @@
+cluster,first,last,range_size,genes_present,genes_missing
+act,SCO5071,SCO5092,22,16,6
+red,SCO5877,SCO5898,22,16,6
+cpk,SCO6273,SCO6288,16,5,11
+cda,SCO3210,SCO3249,40,26,14

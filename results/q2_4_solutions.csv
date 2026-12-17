@@ -1,0 +1,5 @@
+run,modifications,n_modifications,objective
+gko_bpcy,,0,0.0
+gko_wyield,SCO6412:0,1,0.0003460944206014045
+gou_bpcy,,0,0.0
+gou_wyield,SCO3059:0.125,1,0.029876158711972457

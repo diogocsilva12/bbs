@@ -1,0 +1,55 @@
+[project]
+name = "sco-gem-exercise"
+version = "1.0.0"
+description = "Systems Biology 2026/27 exercise: strain analysis and metabolic engineering in Streptomyces coelicolor A3(2), Group 1 (actinorhodin, EX_act_e)."
+requires-python = "==3.14.*"
+
+# Versions are pinned to the interpreter that produced every number in the
+# notebook. cobra and mewpy results depend on the solver build, so a different
+# version can give a different answer.
+dependencies = [
+    "cobra==0.32.1",
+    "mewpy==1.1.0",
+    "pandas==2.3.3",
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "matplotlib==3.11.2",
+]
+
+[project.optional-dependencies]
+# Solvers. GLPK (through swiglpk) is the default and produced every result in
+# Part 1. HiGHS and OSQP together register the optlang "hybrid" interface,
+# which is about 4x faster on isolated single solves and slower on the batch
+# workloads. See the benchmark note in src/config.py.
+solvers = [
+    "swiglpk==5.0.13",
+    "optlang==1.9.1",
+    "highspy==1.16.1",
+    "osqp==1.1.3",
+]
+
+# Evolutionary search engines used by MEWpy in task 2.4.
+optimization = [
+    "inspyred==1.0.3",
+    "jmetalpy==1.10.0",
+]
+
+notebook = [
+    "jupyterlab==4.7.0",
+    "notebook==7.7.0",
+    "ipykernel==7.4.0",
+]
+
+[tool.sco-gem]
+# Fixed conventions for the exercise. The authority is src/config.py; these are
+# recorded here so the project file states them in one place.
+model = "Sco-GEM.xml"
+model_version = "1.3.1"
+biomass_reaction = "BIOMASS_SCO_tRNA"
+group = 1
+target_compound = "actinorhodin"
+target_reaction = "EX_act_e"
+solver = "glpk"
+processes = 8
+tolerance = 1e-9
+essential_fraction = 0.01

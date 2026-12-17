@@ -1,0 +1,8 @@
+*.pdf
+.venv
+.ruff_cache
+.quarto
+lay_report
+report
+**__pycache__**
+**.DS_Store**

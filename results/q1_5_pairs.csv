@@ -1,0 +1,2 @@
+exchange_id_1,exchange_id_2,metabolite_name_1,metabolite_name_2,metabolite_id_1,metabolite_id_2,growth_rate,shared_element,elements_1,elements_2
+EX_fe2_e,EX_fe3_e,Fe2+,Fe3+,fe2_e,fe3_e,-3.833365149548372e-18,Fe,{'Fe': 1},{'Fe': 1}

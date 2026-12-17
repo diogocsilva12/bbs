@@ -1,0 +1,5 @@
+run,problem,objective_name,best_objective,n_solutions,wall_clock_s,only_zero_solutions,error
+gko_bpcy,GKOProblem,BPCY,0.0,1,324.09355587512255,True,
+gko_wyield,GKOProblem,WYIELD,0.0003460944206014045,1,109.56750416592695,False,
+gou_bpcy,GOUProblem,BPCY,0.0,1,728.089079707861,True,
+gou_wyield,GOUProblem,WYIELD,0.029876158711972457,1,518.8586760407779,False,

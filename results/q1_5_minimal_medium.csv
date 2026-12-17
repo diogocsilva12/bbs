@@ -1,0 +1,17 @@
+exchange_id,metabolite_name,metabolite_id,uptake_bound
+EX_ca2_e,Calcium,ca2_e,1000.0
+EX_cl_e,Chloride,cl_e,1000.0
+EX_cobalt2_e,Co2+,cobalt2_e,1000.0
+EX_cu2_e,Cu2+,cu2_e,1000.0
+EX_fe2_e,Fe2+,fe2_e,1000.0
+EX_glc__D_e,D-Glucose,glc__D_e,0.8
+EX_k_e,potassium,k_e,1000.0
+EX_mg2_e,magnesium,mg2_e,1000.0
+EX_mn2_e,Mn2+,mn2_e,1000.0
+EX_mobd_e,Molybdate,mobd_e,1000.0
+EX_nh4_e,Ammonium,nh4_e,1000.0
+EX_ni2_e,nickel,ni2_e,1000.0
+EX_o2_e,O2,o2_e,1000.0
+EX_pi_e,Phosphate,pi_e,1000.0
+EX_so4_e,Sulfate,so4_e,1000.0
+EX_zn2_e,Zinc,zn2_e,1000.0

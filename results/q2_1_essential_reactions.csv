@@ -1,0 +1,498 @@
+reaction_id,reaction_name,subsystem,gene_rule,mutant_growth_rate
+2MBCOATA,2-Methyl-butanoyl-CoA-ACP transacylase,Lipid metabolism,(SCO1271 or SCO2388 or SCO6564) and (SCO2389 or SCO0549 or SCO1267 or SCO1272),0.0
+3HAD100,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C10:0),Lipid metabolism,,0.0
+3HAD110,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C11:0),Lipid metabolism,,0.0
+3HAD120,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C12:0),Lipid metabolism,,0.0
+3HAD121,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C12:1),Lipid metabolism,,0.0
+3HAD130,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C13:0),Lipid metabolism,,0.0
+3HAD140,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C14:0),Lipid metabolism,,0.0
+3HAD141,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C14:1),Lipid metabolism,,0.0
+3HAD150,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C15:0),Lipid metabolism,,0.0
+3HAD160,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C16:0),Lipid metabolism,,0.0
+3HAD161,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C16:1),Lipid metabolism,,0.0
+3HAD50,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C5:0),Lipid metabolism,,0.0
+3HAD60,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C6:0),Lipid metabolism,,0.0
+3HAD70,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C7:0),Lipid metabolism,,0.0
+3HAD80,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C8:0),Lipid metabolism,,0.0
+3HAD90,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C9:0),Lipid metabolism,,0.0
+3HADai110,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (ante-iso-C11:0),Lipid metabolism,,0.0
+3HADai130,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (ante-iso-C13:0),Lipid metabolism,,0.0
+3HADai150,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (ante-iso-C15:0),Lipid metabolism,,0.0
+3HADai170,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (ante-iso-C17:0),Lipid metabolism,,0.0
+3HADai70,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (ante-iso-C7:0),Lipid metabolism,,0.0
+3HADai90,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (ante-iso-C9:0),Lipid metabolism,,0.0
+3HADi100,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C10:0),Lipid metabolism,,0.0
+3HADi110,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C11:0),Lipid metabolism,,0.0
+3HADi120,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C12:0),Lipid metabolism,,0.0
+3HADi130,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C13:0),Lipid metabolism,,0.0
+3HADi140,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C14:0),Lipid metabolism,,0.0
+3HADi150,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C15:0),Lipid metabolism,,0.0
+3HADi160,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C16:0),Lipid metabolism,,0.0
+3HADi170,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C17:0),Lipid metabolism,,0.0
+3HADi60,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C6:0),Lipid metabolism,,0.0
+3HADi70,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C7:0),Lipid metabolism,,0.0
+3HADi80,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C8:0),Lipid metabolism,,0.0
+3HADi90,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (iso-C9:0),Lipid metabolism,,0.0
+3OAR100,3-oxoacyl-[acyl-carrier-protein] reductase (n-C10:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR110,3-oxoacyl-[acyl-carrier-protein] reductase (n-C11:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR120,3-oxoacyl-[acyl-carrier-protein] reductase (n-C12:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR121,3-oxoacyl-[acyl-carrier-protein] reductase (n-C12:1),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR130,3-oxoacyl-[acyl-carrier-protein] reductase (n-C13:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR140,3-oxoacyl-[acyl-carrier-protein] reductase (n-C14:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR141,3-oxoacyl-[acyl-carrier-protein] reductase (n-C14:1),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR150,3-oxoacyl-[acyl-carrier-protein] reductase (n-C15:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR160,3-oxoacyl-[acyl-carrier-protein] reductase (n-C16:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR161,3-oxoacyl-[acyl-carrier-protein] reductase (n-C16:1),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR50,3-oxoacyl-[acyl-carrier-protein] reductase (n-C5:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR60,3-oxoacyl-[acyl-carrier-protein] reductase (n-C6:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR70,3-oxoacyl-[acyl-carrier-protein] reductase (n-C7:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR80,3-oxoacyl-[acyl-carrier-protein] reductase (n-C8:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAR90,3-oxoacyl-[acyl-carrier-protein] reductase (n-C9:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARai110,3-oxoacyl-[acyl-carrier-protein] reductase (ante-iso-C11:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARai130,3-oxoacyl-[acyl-carrier-protein] reductase (ante-iso-C13:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARai150,3-oxoacyl-[acyl-carrier-protein] reductase (ante-iso-C15:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARai170,3-oxoacyl-[acyl-carrier-protein] reductase (ante-iso-C17:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARai70,3-oxoacyl-[acyl-carrier-protein] reductase (ante-iso-C7:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARai90,3-oxoacyl-[acyl-carrier-protein] reductase (ante-iso-C9:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi100,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C10:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi110,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C11:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi120,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C12:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi130,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C13:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi140,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C14:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi150,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C15:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi160,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C16:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi170,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C17:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi60,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C6:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi70,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C7:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi80,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C8:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OARi90,3-oxoacyl-[acyl-carrier-protein] reductase (iso-C9:0),Lipid metabolism,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO3502 or SCO4501 or SCO4681 or SCO6264 or SCO7266,0.0
+3OAS100,3-oxoacyl-[acyl-carrier-protein] synthase (n-C10:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS110,3-oxoacyl-[acyl-carrier-protein] synthase (n-C11:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS120,3-oxoacyl-[acyl-carrier-protein] synthase (n-C12:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS121,3-oxoacyl-[acyl-carrier-protein] synthase (n-C12:1),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS130,3-oxoacyl-[acyl-carrier-protein] synthase (n-C13:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS140,3-oxoacyl-[acyl-carrier-protein] synthase (n-C14:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS141,3-oxoacyl-[acyl-carrier-protein] synthase (n-C14:1),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS150,3-oxoacyl-[acyl-carrier-protein] synthase (n-C15:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS160,3-oxoacyl-[acyl-carrier-protein] synthase (n-C16:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS161,3-oxoacyl-[acyl-carrier-protein] synthase (n-C16:1),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS50,3-oxoacyl-[acyl-carrier-protein] synthase (n-C5:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS60,3-oxoacyl-[acyl-carrier-protein] synthase (n-C6:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS70,3-oxoacyl-[acyl-carrier-protein] synthase (n-C7:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS80,3-oxoacyl-[acyl-carrier-protein] synthase (n-C8:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OAS90,3-oxoacyl-[acyl-carrier-protein] synthase (n-C9:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASai110,3-oxoacyl-[acyl-carrier-protein] synthase (ante-iso-C11:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASai130,3-oxoacyl-[acyl-carrier-protein] synthase (ante-iso-C13:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASai150,3-oxoacyl-[acyl-carrier-protein] synthase (ante-iso-C15:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASai170,3-oxoacyl-[acyl-carrier-protein] synthase (ante-iso-C17:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASai70,3-oxoacyl-[acyl-carrier-protein] synthase (ante-iso-C7:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASai90,3-oxoacyl-[acyl-carrier-protein] synthase (ante-iso-C9:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi100,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C10:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi110,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C11:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi120,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C12:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi130,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C13:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi140,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C14:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi150,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C15:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi160,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C16:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi170,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C17:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi60,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C6:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi70,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C7:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi80,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C8:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+3OASi90,3-oxoacyl-[acyl-carrier-protein] synthase (iso-C9:0),Lipid metabolism,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+5DOAN,5'-deoxyadenosine nuclosidase,Metabolism of cofactors and vitamins,,0.0
+5MTRt2,5-Methylthio-D-ribose transport via proton symport,Membrane transport,,0.0
+ACBIPGT,Adenosyl cobinamide phosphate guanyltransferase,Metabolism of cofactors and vitamins,SCO2173,0.0
+ACHBS,2-aceto-2-hydroxybutanoate synthase,Amino acid metabolism,(SCO5512 or SCO2769 or SCO6584) and SCO5513,0.0
+ACPPAT140,acyl-(acyl carrier protein):phosphate acyltransferase (C14:0),Lipid metabolism,,0.0
+ACPPAT150,acyl-(acyl carrier protein):phosphate acyltransferase (C15:0),Lipid metabolism,,0.0
+ACPPAT160,acyl-(acyl carrier protein):phosphate acyltransferase (C16:0),Lipid metabolism,,0.0
+ACPPAT161,acyl-(acyl carrier protein):phosphate acyltransferase (C16:1),Lipid metabolism,,0.0
+ACPPATai150,acyl-(acyl carrier protein):phosphate acyltransferase (ante-iso-C15:0),Lipid metabolism,,0.0
+ACPPATai170,acyl-(acyl carrier protein):phosphate acyltransferase (ante-iso-C17:0),Lipid metabolism,,0.0
+ACPPATi140,acyl-(acyl carrier protein):phosphate acyltransferase (iso-C14:0),Lipid metabolism,,0.0
+ACPPATi150,acyl-(acyl carrier protein):phosphate acyltransferase (iso-C15:0),Lipid metabolism,,0.0
+ACPPATi160,acyl-(acyl carrier protein):phosphate acyltransferase (iso-C16:0),Lipid metabolism,,0.0
+ACPPATi170,acyl-(acyl carrier protein):phosphate acyltransferase (iso-C17:0),Lipid metabolism,,0.0
+ADCL,4-aminobenzoate synthase,Metabolism of cofactors and vitamins,SCO1546,0.0
+ADCPS2,adenosylcobinamide-phosphate synthase,Metabolism of cofactors and vitamins,SCO1847,0.0
+ADCS,4-amino-4-deoxychorismate synthase,Metabolism of cofactors and vitamins,SCO1547 or SCO3851,0.0
+ADCYRS,adenosylcobyric acid synthase (glutamine-hydrolysing),Metabolism of cofactors and vitamins,SCO1848,0.0
+ADMDC,adenosylmethionine decarboxylase,Amino acid metabolism,,0.0
+ADOCBLS,Adenosylcobalamin 5'-phosphate synthase,Metabolism of cofactors and vitamins,SCO2177,0.0
+ADSK,adenylyl-sulfate kinase,Amino acid metabolism,SCO6099,0.0
+ADSL1r,adenylsuccinate lyase,Nucleotide metabolism,SCO1254,0.0
+ADSL2r,adenylosuccinate lyase,Nucleotide metabolism,SCO1254,0.0
+ADSS,adenylosuccinate synthase,Nucleotide metabolism,SCO3629,0.0
+AGPAT140,1-tetradecanoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C14:0),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AGPAT150,1-pentadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C15:0),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AGPAT160,1-hexadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C16:0),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AGPAT161,1-hexadec-7-enoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C16:1),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AGPATai150,1-pentadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (ante-iso-C15:0),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AGPATai170,1-heptadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (ante-iso-C17:0),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AGPATi140,1-tetradecanoyl-sn-glycerol 3-phosphate O-acyltransferase (iso-C14:0),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AGPATi150,1-pentadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (iso-C15:0),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AGPATi160,1-hexadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (iso-C16:0),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AGPATi170,1-heptadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (iso-C17:0),Lipid metabolism,SCO0920 or SCO1085 or SCO1228 or SCO1566 or SCO1759 or SCO2122,0.0
+AHCi,adenosylhomocysteinase,Amino acid metabolism,SCO3023,0.0
+AHMMPS,4-amino-5-hydroxymethyl-2-methylpyrimidine synthetase,Metabolism of cofactors and vitamins,SCO3928,0.0
+AICART,phosphoribosylaminoimidazolecarboxamide formyltransferase,Nucleotide metabolism,SCO4814,0.0
+AIRCr,phosphoribosylaminoimidazole carboxylase,Nucleotide metabolism,SCO3059 and SCO3060,0.0
+ALAALAr,D-alanine-D-alanine ligase,Glycan biosynthesis and metabolism,SCO5560,0.0
+ALATRS,Alanyl-tRNA synthetase,Biomass and maintenance functions,SCO1501,0.0
+AMAOTr,adenosylmethionine-8-amino-7-oxononanoate transaminase,Metabolism of cofactors and vitamins,SCO1245,0.0
+ANPRT,anthranilate phosphoribosyltransferase,Amino acid metabolism,SCO2147 or SCO3212,0.0
+AOXSr2,8-amino-7-oxononanoate synthase,Metabolism of cofactors and vitamins,SCO1243,0.0
+APG3PAT140,acyl-phosphate:glycerol-3-phosphate acyltransferase (C14:0),Lipid metabolism,,0.0
+APG3PAT150,acyl-phosphate:glycerol-3-phosphate acyltransferase (C15:0),Lipid metabolism,,0.0
+APG3PAT160,acyl-phosphate:glycerol-3-phosphate acyltransferase (C16:0),Lipid metabolism,,0.0
+APG3PAT161,acyl-phosphate:glycerol-3-phosphate acyltransferase (C16:1),Lipid metabolism,,0.0
+APG3PATai150,acyl-phosphate:glycerol-3-phosphate acyltransferase (ante-iso-C15:0),Lipid metabolism,,0.0
+APG3PATai170,acyl-phosphate:glycerol-3-phosphate acyltransferase (ante-iso-C17:0),Lipid metabolism,,0.0
+APG3PATi140,acyl-phosphate:glycerol-3-phosphate acyltransferase (iso-C14:0),Lipid metabolism,,0.0
+APG3PATi150,acyl-phosphate:glycerol-3-phosphate acyltransferase (iso-C15:0),Lipid metabolism,,0.0
+APG3PATi160,acyl-phosphate:glycerol-3-phosphate acyltransferase (iso-C16:0),Lipid metabolism,,0.0
+APG3PATi170,acyl-phosphate:glycerol-3-phosphate acyltransferase (iso-C17:0),Lipid metabolism,,0.0
+APRAUR,5-amino-6-(5-phosphoribosylamino)uracil reductase,Metabolism of cofactors and vitamins,SCO2688 or SCO6058 or SCO4106,0.0
+ARGSL,argininosuccinate lyase,Amino acid metabolism,SCO1570,0.0
+ARGSS,argininosuccinate synthase,Amino acid metabolism,SCO7036,0.0
+ARGTRS,Arginyl-tRNA synthetase,Biomass and maintenance functions,SCO3304 or SCO5352,0.0
+ASAD,aspartate-semialdehyde dehydrogenase,Amino acid metabolism,SCO2640 or SCO3614,0.0
+ASNS1,asparagine synthase (glutamine-hydrolysing),Amino acid metabolism,SCO0386,0.0
+ASNTRS,Asparaginyl-tRNA synthetase,Biomass and maintenance functions,,0.0
+ASPCT,aspartate carbamoyltransferase,Nucleotide metabolism,SCO1487,0.0
+ASPK,aspartate kinase,Amino acid metabolism,SCO3615,0.0
+ASPTRS,Aspartyl-tRNA synthetase,Biomass and maintenance functions,SCO3795,0.0
+ATPPRT,ATP phosphoribosyltransferase,Amino acid metabolism,SCO1438,0.0
+BIOMASS_SCO_tRNA,S. coelicolor biomass function with AA replaced by tRNA-AA,Biomass and maintenance functions,,0.0
+BPNT,"3',5'-bisphosphate nucleotidase",Amino acid metabolism,SCO5161,0.0
+BTS5,Biotin synthase,Metabolism of cofactors and vitamins,SCO1244,0.0
+CARBOHYDRATE_PSEUDO,Carbohydrate pseudoreaction,Biomass and maintenance functions,,0.0
+CBPS,carbamoyl-phosphate synthase (glutamine-hydrolysing),Amino acid metabolism,SCO1483 and SCO1484,0.0
+CDPMEK,4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase,Metabolism of terpenoids and polyketides,SCO3148,0.0
+CELL_WALL_PSEUDO,Cell wall pseudoreaction,Biomass and maintenance functions,,0.0
+CHORM,chorismate mutase,Amino acid metabolism,SCO1762 or SCO2019 or SCO4784,0.0
+CHORS,chorismate synthase,Amino acid metabolism,SCO1496,0.0
+CIGAMS,cys-1L-myo-inositol 2-deoxy-D-glucopyranoside synthase,Metabolism of cofactors and vitamins,SCO1663,0.0
+CLPNS140,cardiolipin synthase (n-C14:0),Lipid metabolism,SCO7081,0.0
+CLPNS150,cardiolipin synthase (n-C15:0),Lipid metabolism,SCO7081,0.0
+CLPNS160,cardiolipin synthase (n-C16:0),Lipid metabolism,SCO7081,0.0
+CLPNS161,cardiolipin synthase (n-C16:1),Lipid metabolism,SCO7081,0.0
+CLPNSII140,cardiolipin synthase II (n-C14:0),Lipid metabolism,SCO1389,0.0
+CLPNSII150,cardiolipin synthase II (n-C15:0),Lipid metabolism,SCO1389,0.0
+CLPNSII160,cardiolipin synthase II (n-C16:0),Lipid metabolism,SCO1389,0.0
+CLPNSII161,cardiolipin synthase II (n-C16:1),Lipid metabolism,SCO1389,0.0
+CLPNSIIai150,cardiolipin synthase II (ante-iso-C15:0),Lipid metabolism,SCO1389,0.0
+CLPNSIIai170,cardiolipin synthase II (ante-iso-C17:0),Lipid metabolism,SCO1389,0.0
+CLPNSIIi140,cardiolipin synthase II (iso-C14:0),Lipid metabolism,SCO1389,0.0
+CLPNSIIi150,cardiolipin synthase II (iso-C15:0),Lipid metabolism,SCO1389,0.0
+CLPNSIIi160,cardiolipin synthase II (iso-C16:0),Lipid metabolism,SCO1389,0.0
+CLPNSIIi170,cardiolipin synthase II (iso-C17:0),Lipid metabolism,SCO1389,0.0
+CLPNSai150,cardiolipin synthase (ante-iso-C15:0),Lipid metabolism,SCO7081,0.0
+CLPNSai170,cardiolipin synthase (ante-iso-C17:0),Lipid metabolism,SCO7081,0.0
+CLPNSi140,cardiolipin synthase (iso-C14:0),Lipid metabolism,SCO7081,0.0
+CLPNSi150,cardiolipin synthase (iso-C15:0),Lipid metabolism,SCO7081,0.0
+CLPNSi160,cardiolipin synthase (iso-C16:0),Lipid metabolism,SCO7081,0.0
+CLPNSi170,cardiolipin synthase (iso-C17:0),Lipid metabolism,SCO7081,0.0
+CLt3_2,chloride transport out via proton antiport (2:1),Inorganic Ion Transport and metabolism,SCO5964 or SCO6320,0.0
+COCHL,cobaltochelatase,Metabolism of cofactors and vitamins,SCO1849,0.0
+CPMPS,cyclic pyranopterin monophosphate synthase,Metabolism of cofactors and vitamins,SCO1821 and SCO3180,0.0
+CPPPGO2,Oxygen Independent coproporphyrinogen-III oxidase,Metabolism of cofactors and vitamins,SCO2559,0.0
+CU2t,copper transport in via permease (no H+),Inorganic Ion Transport and metabolism,,0.0
+CYRDAAT,"cob(I)yrinic acid a,c-diamide adenosyltransferase",Metabolism of cofactors and vitamins,SCO1851 or SCO5381,0.0
+CYRDAR,"cob(II)yrinic acid a,c-diamide reductase",Metabolism of cofactors and vitamins,,0.0
+CYSTRS,Cysteinyl-tRNA synthetase,Biomass and maintenance functions,SCO4235,0.0
+DAPDC,diaminopimelate decarboxylase,Amino acid metabolism,SCO0315 or SCO5353 or SCO6438,0.0
+DAPE,diaminopimelate epimerase,Amino acid metabolism,SCO5793,0.0
+DASYN140,CDP-diacylglycerol synthetase (n-C14:0),Lipid metabolism,SCO5628,0.0
+DASYN150,CDP-diacylglycerol synthetase (n-C15:0),Lipid metabolism,SCO5628,0.0
+DASYN160,CDP-diacylglycerol synthetase (n-C16:0),Lipid metabolism,SCO5628,0.0
+DASYN161,CDP-diacylglycerol synthetase (n-C16:1),Lipid metabolism,SCO5628,0.0
+DASYNai150,CDP-diacylglycerol synthetase (ante-iso-C15:0),Lipid metabolism,SCO5628,0.0
+DASYNai170,CDP-diacylglycerol synthetase (ante-iso-C17:0),Lipid metabolism,SCO5628,0.0
+DASYNi140,CDP-diacylglycerol synthetase (iso-C14:0),Lipid metabolism,SCO5628,0.0
+DASYNi150,CDP-diacylglycerol synthetase (iso-C15:0),Lipid metabolism,SCO5628,0.0
+DASYNi160,CDP-diacylglycerol synthetase (iso-C16:0),Lipid metabolism,SCO5628,0.0
+DASYNi170,CDP-diacylglycerol synthetase (iso-C17:0),Lipid metabolism,SCO5628,0.0
+DB4PS,"3,4-Dihydroxy-2-butanone-4-phosphate synthase",Metabolism of cofactors and vitamins,SCO1441,0.0
+DBTS,dethiobiotin synthase,Metabolism of cofactors and vitamins,SCO1246,0.0
+DDPA,3-deoxy-D-arabino-heptulosonate 7-phosphate synthetase,Amino acid metabolism,SCO2115 or SCO3210,0.0
+DHAD2,"Dihydroxy-acid dehydratase (2,3-dihydroxy-3-methylpentanoate)",Amino acid metabolism,SCO1176 or SCO1888 or SCO3345,0.0
+DHDPS,dihydrodipicolinate synthase,Amino acid metabolism,SCO1889 or SCO1912 or SCO5744 or SCO6292,0.0
+DHFR,dihydrofolate reductase,Metabolism of cofactors and vitamins,,0.0
+DHFS,dihydrofolate synthase,Metabolism of cofactors and vitamins,SCO2614,0.0
+DHNPA2r,dihydroneopterin aldolase reversible,Metabolism of cofactors and vitamins,SCO3400,0.0
+DHORTS,dihydroorotase,Nucleotide metabolism,SCO1486,0.0
+DHPPDA2,diaminohydroxyphosphoribosylaminopryrimidine deaminase (25drapp),Metabolism of cofactors and vitamins,SCO2688,0.0
+DHQS,3-dehydroquinate synthase,Amino acid metabolism,SCO1494,0.0
+DHQTi,"3-dehydroquinate dehydratase, irreversible",Amino acid metabolism,SCO1961,0.0
+DMATT,dimethylallyltranstransferase,Metabolism of terpenoids and polyketides,SCO0185 or SCO0565 or SCO0568 or SCO5250 or SCO6763,0.0
+DMBZIDS,"5,6-dimethylbenzimidazole synthase",Metabolism of cofactors and vitamins,,0.0
+DM_4crsol_c,Sink needed to allow p-Cresol to leave system,Exchange,,0.0
+DM_5drib_c,Sink needed to allow 5'-deoxyribose to leave system,Exchange,,0.0
+DM_amob_c,Sink needed to allow S-Adenosyl-4-methylthio-2-oxobutanoate to leave system,Exchange,,0.0
+DM_dalua_c,Sink needed to allow dialuric acid to leave system,Exchange,,0.0
+DNA_PSEUDO,DNA pseudoreaction,Biomass and maintenance functions,,0.0
+DPCOAK,dephospho-CoA kinase,Metabolism of cofactors and vitamins,SCO1996,0.0
+DPR,2-dehydropantoate 2-reductase,Metabolism of cofactors and vitamins,SCO0462 or SCO6562,0.0
+DTMPK,dTMP kinase,Nucleotide metabolism,SCO3542,0.0
+DXPRIi,1-deoxy-D-xylulose reductoisomerase,Metabolism of cofactors and vitamins,SCO5694,0.0
+DXPS,1-deoxy-D-xylulose 5-phosphate synthase,Metabolism of cofactors and vitamins,SCO6013 or SCO6768,0.0
+EGMEACPR,Enoylglutaryl-[ACP] methyl ester reductase,Metabolism of cofactors and vitamins,SCO1814,0.0
+EPMEACPR,Enoylpimeloyl-[ACP] methyl ester reductase,Metabolism of cofactors and vitamins,SCO1814,0.0
+EX_5mtr_e,5-Methylthio-D-ribose exchange,Exchange,,0.0
+EX_ca2_e,Calcium exchange,Exchange,,0.0
+EX_cl_e,Chloride exchange,Exchange,,0.0
+EX_cobalt2_e,Co2+ exchange,Exchange,,0.0
+EX_cu2_e,Cu2+ exchange,Exchange,,0.0
+EX_glc__D_e,D-Glucose exchange,Exchange,,0.0
+EX_k_e,K+ exchange,Exchange,,0.0
+EX_mg2_e,Mg exchange,Exchange,,0.0
+EX_mn2_e,Mn2+ exchange,Exchange,,0.0
+EX_mobd_e,Molybdate exchange,Exchange,,0.0
+EX_nh4_e,Ammonia exchange,Exchange,,0.0
+EX_ni2_e,Ni2+ exchange,Exchange,,0.0
+EX_o2_e,O2 exchange,Exchange,,0.0
+EX_pi_e,Phosphate exchange,Exchange,,0.0
+EX_so4_e,Sulfate exchange,Exchange,,0.0
+EX_zn2_e,Zinc exchange,Exchange,,0.0
+FCLT,Ferrochelatase,Metabolism of cofactors and vitamins,SCO5859,0.0
+FMNAT,FMN adenylyltransferase,Metabolism of cofactors and vitamins,SCO5711,0.0
+FRTT,farnesyltranstransferase,Metabolism of terpenoids and polyketides,SCO0185 or SCO0565 or SCO0568 or SCO5250 or SCO6763,0.0
+G1PACT,glucosamine-1-phosphate N-acetyltransferase,Carbohydrate metabolism,SCO3122,0.0
+G3PCT,glycerol-3-phosphate cytidylyltransferase,Lipid metabolism,,0.0
+G5SADs,L-glutamate 5-semialdehyde dehydratase (spontaneous),Amino acid metabolism,s0001,0.0
+GARFT,phosphoribosylglycinamide formyltransferase,Nucleotide metabolism,SCO4813,0.0
+GCALDD,Glycolaldehyde dehydrogenase,Carbohydrate metabolism,SCO3486,0.0
+GF6PTA,glutamine-fructose-6-phosphate transaminase,Amino acid metabolism,SCO2789 or SCO4740,0.0
+GGTT,geranylgeranyltranstransferase,Metabolism of cofactors and vitamins,SCO4583,0.0
+GLCS1,glycogen synthase (ADPGlc),Carbohydrate metabolism,SCO0962,0.0
+GLGC,glucose-1-phosphate adenylyltransferase,Carbohydrate metabolism,SCO0961,0.0
+GLNS,glutamine synthetase,Amino acid metabolism,SCO1613 or SCO2198 or SCO2210 or SCO2241 or SCO6962,0.0
+GLNTRS,Glutaminyl-tRNA synthetase,Biomass and maintenance functions,SCO5547,0.0
+GLUPRT,glutamine phosphoribosyldiphosphate amidotransferase,Nucleotide metabolism,SCO4086,0.0
+GLUTRS,Glutamyl-tRNA synthetase,Biomass and maintenance functions,SCO5547 or SCO5498 or SCO5499,0.0
+GLYTRS,Glycyl-tRNA synthetase,Biomass and maintenance functions,SCO2504,0.0
+GRTT,geranyltranstransferase,Metabolism of terpenoids and polyketides,SCO0185 or SCO0565 or SCO0568 or SCO5250 or SCO6763,0.0
+GTPCII2,GTP cyclohydrolase II (25drapp),Metabolism of cofactors and vitamins,SCO1441 or SCO2687 or SCO6655,0.0
+HBADAS,"hydrogenobyrinic acid a,c-diamide synthase (glutamine-hydrolysing)",Metabolism of cofactors and vitamins,SCO1852,0.0
+HCO3E,HCO3 equilibration reaction,Energy metabolism,SCO2093 or SCO3562 or SCO3721 or SCO6055,0.0
+HEMEOS,Heme O synthase,Metabolism of cofactors and vitamins,SCO1934,0.0
+HEPTT,trans-hexaprenyltranstransferase,Metabolism of cofactors and vitamins,SCO4583,0.0
+HEXTT,trans-hexaprenyltranstransferase,Metabolism of cofactors and vitamins,SCO4583,0.0
+HISTP,histidinol-phosphatase,Amino acid metabolism,SCO5208,0.0
+HISTRS,Histidyl-tRNA synthetase,Biomass and maintenance functions,SCO1508,0.0
+HMBS,hydroxymethylbilane synthase,Metabolism of cofactors and vitamins,SCO7343 or SCO3318,0.0
+HSST,homoserine O-succinyltransferase,Amino acid metabolism,,0.0
+HSTPT,histidinol-phosphate transaminase,Amino acid metabolism,SCO1859 or SCO2053 or SCO3944,0.0
+IACGAMS2,1L-myo-inositol 2-Acetamido-2-deoxy-D-glucopyranoside synthesis (UDP-GlcNAc),Metabolism of cofactors and vitamins,SCO4204,0.0
+IBCOATA,Isobutiryl-CoA-ACP transacylase,Lipid metabolism,(SCO1271 or SCO2388 or SCO6564) and (SCO2389 or SCO0549 or SCO1267 or SCO1272),0.0
+ICYSDS,ISC/NIF Cysteine desulfuration,Metabolism of cofactors and vitamins,SCO1921 or SCO2157 or SCO5486,0.0
+IG3PS,Imidazole-glycerol-3-phosphate synthase,Amino acid metabolism,SCO2048 and SCO2051,0.0
+IGAMD,1L-myo-inositol 2-Acetamido-2-deoxy-D-glucopyranoside deacetylase,Metabolism of cofactors and vitamins,SCO5126 or SCO4967,0.0
+IGPDH,imidazoleglycerol-phosphate dehydratase,Amino acid metabolism,SCO2052,0.0
+IGPS,indole-3-glycerol-phosphate synthase,Amino acid metabolism,SCO2039 or SCO3211,0.0
+ILETRS,Isoleucyl-tRNA synthetase,Biomass and maintenance functions,SCO2076,0.0
+IMPC,IMP cyclohydrolase,Nucleotide metabolism,SCO4814,0.0
+IPMD,3-isopropylmalate dehydrogenase,Amino acid metabolism,SCO5522,0.0
+IPPMIa,3-isopropylmalate dehydratase,Amino acid metabolism,SCO5553 and SCO5554,0.0
+IPPMIb,2-isopropylmalate hydratase,Amino acid metabolism,SCO5553 and SCO5554,0.0
+IPPS,2-isopropylmalate synthase,Amino acid metabolism,SCO2528 or SCO5529,0.0
+IVCOATA,Isovaleryl-CoA-ACP transacylase,Lipid metabolism,(SCO1271 or SCO2388 or SCO6564) and (SCO2389 or SCO0549 or SCO1267 or SCO1272),0.0
+LEUTRS,Leucyl-tRNA synthetase,Biomass and maintenance functions,SCO2571,0.0
+LIPID_PSEUDO,Lipid pseudoreaction,Biomass and maintenance functions,,0.0
+LIPOCT,Lipoyl(octanoyl) transferase,Metabolism of cofactors and vitamins,SCO2193,0.0
+LIPOS,Lipoate synthase,Metabolism of cofactors and vitamins,SCO2194,0.0
+LTHRK,threonine-phosphate synthase,Metabolism of cofactors and vitamins,,0.0
+LYSDC,lysine decarboxylase,Amino acid metabolism,SCO7311,0.0
+LYSTRS,Lysyl-tRNA synthetase,Biomass and maintenance functions,SCO3303 or SCO3397 or SCO6384,0.0
+MALACPMT,Malonyl-[ACP] methyltransferase,Metabolism of cofactors and vitamins,,0.0
+MCOATA,Malonyl-CoA-ACP transacylase,Lipid metabolism,SCO2387 and (SCO2389 or SCO0549 or SCO1267 or SCO1272),0.0
+MCTP1A,murein crosslinking transpeptidase 1A:(A2pm->D-ala),Glycan biosynthesis and metabolism,SCO3847 or SCO5301 or SCO2608 or SCO2090,0.0
+MDDCP1,"murein D,D-carboxypeptidase (murein5px4p)",Glycan biosynthesis and metabolism,SCO2090 or SCO2608 or SCO3408 or SCO3811 or SCO4439 or SCO4847 or SCO6131 or SCO7050 or SCO7521,0.0
+MECDPDH2,"2C-methyl-D-erythritol 2,4 cyclodiphosphate dehydratase",Metabolism of terpenoids and polyketides,SCO5696 or SCO6767,0.0
+MECDPS,"2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase",Metabolism of terpenoids and polyketides,SCO4234,0.0
+MEPCT,2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase,Metabolism of terpenoids and polyketides,SCO4233,0.0
+METAT,methionine adenosyltransferase,Amino acid metabolism,SCO1476,0.0
+METS,methionine synthase,Amino acid metabolism,SCO1657,0.0
+METTRS,Methionyl-tRNA synthetase,Biomass and maintenance functions,SCO3792 or SCO6436,0.0
+MI1PS2,myo-Inositol-1-phosphate synthase,Carbohydrate metabolism,SCO3243 or SCO3899 or SCO6573,0.0
+MISC_PSEUDO,Misc pseudoreaction,Biomass and maintenance functions,,0.0
+MNt2,manganese (Mn+2) transport in via proton symport,Membrane transport,SCO4993,0.0
+MOADSUx,"MoaD sulfuration (nadh, assumed)",Metabolism of cofactors and vitamins,SCO5486 and SCO5201,0.0
+MOBDabc,molybdate transport via ABC system,Inorganic Ion Transport and metabolism,(SCO3706 and SCO3705 and SCO3704) or SCO0824,0.0
+MOCOS,molybdenum cofactor synthase,Metabolism of cofactors and vitamins,SCO3181 or SCO3827,0.0
+MOGDS,molybdopterin guanine dinucleotide synthase,Metabolism of cofactors and vitamins,SCO3828,0.0
+MOHMT,3-methyl-2-oxobutanoate hydroxymethyltransferase,Metabolism of cofactors and vitamins,SCO2256,0.0
+MPTAT,molybdopterin adenylyltransferase,Metabolism of cofactors and vitamins,SCO3179,0.0
+MPTG,murein polymerizing transglycosylase,Glycan biosynthesis and metabolism,(SCO3847 or SCO5301) and (SCO2709 or SCO3894),0.0
+MPTS,molybdopterin synthase,Metabolism of cofactors and vitamins,SCO5201,0.0
+MPTSS,molybdopterin synthase sulfurylase,Metabolism of cofactors and vitamins,SCO5178,0.0
+MSHS,mycothiol synthase,Metabolism of cofactors and vitamins,SCO4151,0.0
+MTAN,methylthioadenosine nucleosidase,Amino acid metabolism,SCO5431,0.0
+MTHFC,methenyltetrahydrofolate cyclohydrolase,Metabolism of cofactors and vitamins,SCO4824,0.0
+MTHFD,methylenetetrahydrofolate dehydrogenase (NADP),Metabolism of cofactors and vitamins,SCO4824,0.0
+NADK,NAD kinase,Metabolism of cofactors and vitamins,SCO0410 or SCO1781,0.0
+NDPK4,nucleoside-diphosphate kinase (ATP:dTDP),Nucleotide metabolism,SCO2612,0.0
+NDPK5,nucleoside-diphosphate kinase (ATP:dGDP),Nucleotide metabolism,SCO2612,0.0
+NDPK7,nucleoside-diphosphate kinase (ATP:dCDP),Nucleotide metabolism,SCO2612,0.0
+NDPK8,nucleoside-diphosphate kinase (ATP:dADP),Nucleotide metabolism,SCO2612,0.0
+NH4t,ammonia reversible transport,Inorganic Ion Transport and metabolism,SCO5583 or SCO3085,0.0
+NNDMBRT,Nicotinate-nucleotide dimethylbenzimidazole phosphoribosyltransferase,Metabolism of cofactors and vitamins,SCO1554 or SCO2175,0.0
+NNDPR,nicotinate-nucleotide diphosphorylase (carboxylating),Metabolism of cofactors and vitamins,SCO3381,0.0
+O2t,o2 transport via diffusion,Inorganic Ion Transport and metabolism,s0001,0.0
+OCT,ornithine carbamoyltransferase (irreversible),Amino acid metabolism,SCO5976,0.0
+OCTTT,trans-octaprenyltranstransferase,Metabolism of cofactors and vitamins,SCO4583,0.0
+OGMEACPD,3-Oxo-glutaryl-[ACP] methyl ester dehydratase,Metabolism of cofactors and vitamins,,0.0
+OGMEACPR,3-Oxo-glutaryl-[ACP] methyl ester reductase,Metabolism of cofactors and vitamins,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO4501 or SCO4681,0.0
+OGMEACPS2,3-Oxo-glutaryl-[ACP] methyl ester synthase,Metabolism of cofactors and vitamins,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+OMCDC,2-Oxo-4-methyl-3-carboxypentanoate decarboxylation,Amino acid metabolism,SCO5522,0.0
+OMPDC,orotidine-5'-phosphate decarboxylase,Nucleotide metabolism,SCO1481,0.0
+OPMEACPD,3-Oxo-pimeloyl-[ACP] methyl ester dehydratase,Metabolism of cofactors and vitamins,,0.0
+OPMEACPR,3-Oxo-pimeloyl-[ACP] methyl ester reductase,Metabolism of cofactors and vitamins,SCO0330 or SCO1345 or SCO1346 or SCO1815 or SCO1831 or SCO4501 or SCO4681,0.0
+OPMEACPS,3-Oxo-pimeloyl-[ACP] methyl ester synthase,Metabolism of cofactors and vitamins,SCO0548 or SCO2390 or SCO1266 or SCO3248,0.0
+ORNDC,Ornithine Decarboxylase,Amino acid metabolism,SCO6035,0.0
+ORPT,orotate phosphoribosyltransferase,Nucleotide metabolism,SCO3650,0.0
+P5CR,pyrroline-5-carboxylate reductase,Amino acid metabolism,SCO3337,0.0
+PANTS,pantothenate synthase,Metabolism of cofactors and vitamins,SCO3383,0.0
+PAPA140,Phosphatidate phosphatase (n-C14:0),Lipid metabolism,,0.0
+PAPA150,Phosphatidate phosphatase (n-C15:0),Lipid metabolism,,0.0
+PAPA160,Phosphatidate phosphatase (n-C16:0),Lipid metabolism,,0.0
+PAPA161,Phosphatidate phosphatase (n-C16:1),Lipid metabolism,,0.0
+PAPAai150,Phosphatidate phosphatase (ante-iso-C15:0),Lipid metabolism,,0.0
+PAPAai170,Phosphatidate phosphatase (ante-iso-C17:0),Lipid metabolism,,0.0
+PAPAi140,Phosphatidate phosphatase (iso-C14:0),Lipid metabolism,,0.0
+PAPAi150,Phosphatidate phosphatase (iso-C15:0),Lipid metabolism,,0.0
+PAPAi160,Phosphatidate phosphatase (iso-C16:0),Lipid metabolism,,0.0
+PAPAi170,Phosphatidate phosphatase (iso-C17:0),Lipid metabolism,,0.0
+PAPPT3,"phospho-N-acetylmuramoyl-pentapeptide-transferase (meso-2,6-diaminopimelate)",Glycan biosynthesis and metabolism,SCO2087,0.0
+PC11M,precorrin-4 C11-methyltransferase,Metabolism of cofactors and vitamins,SCO1855,0.0
+PC17M,precorrin-3B C17-methyltransferase,Metabolism of cofactors and vitamins,SCO1857,0.0
+PC20M,precorrin-2 C20-methyltransferase,Metabolism of cofactors and vitamins,SCO1853,0.0
+PC3BS,precorrin-3B synthase,Metabolism of cofactors and vitamins,,0.0
+PC6AR,precorrin-6A reductase,Metabolism of cofactors and vitamins,SCO3283,0.0
+PC6AS,precorrin-6A synthase,Metabolism of cofactors and vitamins,SCO6971,0.0
+PC6YM,"precorrin-6Y C5,15-methyltransferase (decarboxylating)",Metabolism of cofactors and vitamins,SCO1555 or SCO1856,0.0
+PC8XM,precorrin-8X methylmutase,Metabolism of cofactors and vitamins,SCO3282,0.0
+PCOATA,Propionyl-CoA-ACP transacylase,Lipid metabolism,(SCO1271 or SCO2388 or SCO6564) and (SCO2389 or SCO0549 or SCO1267 or SCO1272),0.0
+PGAMT,phosphoglucosamine mutase,Carbohydrate metabolism,SCO4736,0.0
+PGMT,phosphoglucomutase,Carbohydrate metabolism,SCO7443,0.0
+PHETA1,phenylalanine transaminase,Amino acid metabolism,SCO1859 or SCO2053 or SCO3944 or SCO4645 or SCO3658,0.0
+PHETRS,Phenylalanyl-tRNA synthetase,Biomass and maintenance functions,SCO1594 and SCO1595,0.0
+PINOS140,Phosphatidylinositol synthase (n-C14:0),Lipid metabolism,SCO1527,0.0
+PINOS150,Phosphatidylinositol synthase (n-C15:0),Lipid metabolism,SCO1527,0.0
+PINOS160,Phosphatidylinositol synthase (n-C16:0),Lipid metabolism,SCO1527,0.0
+PINOS161,Phosphatidylinositol synthase (n-C16:1),Lipid metabolism,SCO1527,0.0
+PINOSai150,Phosphatidylinositol synthase (ante-iso-C15:0),Lipid metabolism,SCO1527,0.0
+PINOSai170,Phosphatidylinositol synthase (ante-iso-C17:0),Lipid metabolism,SCO1527,0.0
+PINOSi140,Phosphatidylinositol synthase (iso-C14:0),Lipid metabolism,SCO1527,0.0
+PINOSi150,Phosphatidylinositol synthase (iso-C15:0),Lipid metabolism,SCO1527,0.0
+PINOSi160,Phosphatidylinositol synthase (iso-C16:0),Lipid metabolism,SCO1527,0.0
+PINOSi170,Phosphatidylinositol synthase (iso-C17:0),Lipid metabolism,SCO1527,0.0
+PMDPHT,pyrimidine phosphatase,Metabolism of cofactors and vitamins,,0.0
+PMEACPE,Pimeloyl-[ACP] methyl ester esterase,Metabolism of cofactors and vitamins,,0.0
+PMPK,phosphomethylpyrimidine kinase,Metabolism of cofactors and vitamins,SCO5563,0.0
+PNTK,pantothenate kinase,Metabolism of cofactors and vitamins,SCO3380 or SCO4738,0.0
+PPBNGS,porphobilinogen synthase,Metabolism of cofactors and vitamins,SCO3311,0.0
+PPCDC,phosphopantothenoylcysteine decarboxylase,Metabolism of cofactors and vitamins,SCO1477,0.0
+PPND,prephenate dehydrogenase,Amino acid metabolism,SCO1761 or SCO3221,0.0
+PPNDH,prephenate dehydratase,Amino acid metabolism,SCO3962,0.0
+PPPGO,protoporphyrinogen oxidase (aerobic),Metabolism of cofactors and vitamins,SCO6041,0.0
+PPTT,trans-pentaprenyltranstransferase,Metabolism of cofactors and vitamins,SCO4583,0.0
+PRAGSr,phosphoribosylglycinamide synthase,Nucleotide metabolism,SCO4068,0.0
+PRAIS,phosphoribosylaminoimidazole synthase,Nucleotide metabolism,SCO4087,0.0
+PRAIi,phosphoribosylanthranilate isomerase (irreversible),Amino acid metabolism,SCO2050,0.0
+PRAMPC,phosphoribosyl-AMP cyclohydrolase,Amino acid metabolism,SCO2044,0.0
+PRASCSi,phosphoribosylaminoimidazolesuccinocarboxamide synthase,Nucleotide metabolism,SCO4071,0.0
+PRATPP,phosphoribosyl-ATP pyrophosphatase,Amino acid metabolism,SCO1439,0.0
+PRFGS,phosphoribosylformylglycinamidine synthase,Nucleotide metabolism,SCO4077 and SCO4078 and SCO4079,0.0
+PRMICI,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino)imidazole-4-carboxamide isomerase (irreversible),Amino acid metabolism,SCO2050,0.0
+PROTEIN_PSEUDO_tRNA,Protein pseudoreaction with tRNA-AA instead of AA,Biomass and maintenance functions,,0.0
+PROTRS,Prolyl-tRNA synthetase,Biomass and maintenance functions,SCO5699,0.0
+PRPPS,phosphoribosylpyrophosphate synthetase,Nucleotide metabolism,SCO0782 or SCO3123,0.0
+PSCVT,3-phosphoshikimate 1-carboxyvinyltransferase,Amino acid metabolism,SCO5212 or SCO6819,0.0
+PSD140,Phosphatidylserine decarboxylase (n-C14:0),Lipid metabolism,SCO6468,0.0
+PSD150,Phosphatidylserine decarboxylase (n-C15:0),Lipid metabolism,SCO6468,0.0
+PSD160,Phosphatidylserine decarboxylase (n-C16:0),Lipid metabolism,SCO6468,0.0
+PSD161,Phosphatidylserine decarboxylase (n-C16:1),Lipid metabolism,SCO6468,0.0
+PSDai150,Phosphatidylserine decarboxylase (ante-iso-C15:0),Lipid metabolism,SCO6468,0.0
+PSDai170,Phosphatidylserine decarboxylase (ante-iso-C17:0),Lipid metabolism,SCO6468,0.0
+PSDi140,Phosphatidylserine decarboxylase (iso-C14:0),Lipid metabolism,SCO6468,0.0
+PSDi150,Phosphatidylserine decarboxylase (iso-C15:0),Lipid metabolism,SCO6468,0.0
+PSDi160,Phosphatidylserine decarboxylase (iso-C16:0),Lipid metabolism,SCO6468,0.0
+PSDi170,Phosphatidylserine decarboxylase (iso-C17:0),Lipid metabolism,SCO6468,0.0
+PSSA140,Phosphatidylserine syntase (n-C14:0),Lipid metabolism,SCO6467,0.0
+PSSA150,Phosphatidylserine syntase (n-C15:0),Lipid metabolism,SCO6467,0.0
+PSSA160,Phosphatidylserine syntase (n-C16:0),Lipid metabolism,SCO6467,0.0
+PSSA161,Phosphatidylserine syntase (n-C16:1),Lipid metabolism,SCO6467,0.0
+PSSAai150,Phosphatidylserine syntase (ante-iso-C15:0),Lipid metabolism,SCO6467,0.0
+PSSAai170,Phosphatidylserine syntase (ante-iso-C17:0),Lipid metabolism,SCO6467,0.0
+PSSAi140,Phosphatidylserine syntase (iso-C14:0),Lipid metabolism,SCO6467,0.0
+PSSAi150,Phosphatidylserine syntase (iso-C15:0),Lipid metabolism,SCO6467,0.0
+PSSAi160,Phosphatidylserine syntase (iso-C16:0),Lipid metabolism,SCO6467,0.0
+PSSAi170,Phosphatidylserine syntase (iso-C17:0),Lipid metabolism,SCO6467,0.0
+PTPATi,pantetheine-phosphate adenylyltransferase,Metabolism of cofactors and vitamins,SCO5568,0.0
+PYDXPS,Pyridoxal 5-phosphate synthase,Metabolism of cofactors and vitamins,SCO1522 and SCO1523,0.0
+QULNS,quinolinate synthase,Metabolism of cofactors and vitamins,SCO2162,0.0
+RBFK,riboflavin kinase,Metabolism of cofactors and vitamins,SCO5711,0.0
+RBFSa,riboflavin synthase,Metabolism of cofactors and vitamins,SCO1440,0.0
+RBFSb,riboflavin synthase,Metabolism of cofactors and vitamins,SCO1443,0.0
+RNA_PSEUDO,RNA pseudoreaction,Biomass and maintenance functions,,0.0
+RZ5PP,alpha-ribazole 5-phosphate phosphatase,Metabolism of cofactors and vitamins,SCO2299,0.0
+S2FE2SR,SUF [2Fe-2S] regeneration,Metabolism of cofactors and vitamins,SCO1925 and SCO1922 and SCO1924 and SCO1921,0.0
+S2FE2SS,SUF [2Fe-2S] Synthesis,Metabolism of cofactors and vitamins,SCO1925 and SCO1922 and SCO1924 and SCO1921,0.0
+S2FE2SS2,SUF [2Fe-2S] Synthesis II,Metabolism of cofactors and vitamins,SCO1925 and SCO1922 and SCO1924 and SCO1921,0.0
+S4FE4SR,SUF [4Fe-4S] Reduction,Metabolism of cofactors and vitamins,SCO1925 and SCO1922 and SCO1924,0.0
+S4FE4ST,SUF [4Fe-4S] Transfer,Metabolism of cofactors and vitamins,SCO1925 and SCO1922 and SCO1924,0.0
+SADT2,Sulfate adenyltransferase,Energy metabolism,SCO6097 and SCO6098,0.0
+SCYSDS,SUF Cysteine desulfuration,Energy metabolism,SCO1921,0.0
+SDPDS,succinyl-diaminopimelate desuccinylase,Amino acid metabolism,SCO5139,0.0
+SDPTA,succinyldiaminopimelate transaminase,Amino acid metabolism,SCO1577 or SCO3658,0.0
+SERTRS,Seryl-tRNA synthetase,Biomass and maintenance functions,SCO3961,0.0
+SHCHD2,sirohydrochlorin dehydrogenase (NAD),Metabolism of cofactors and vitamins,SCO1553,0.0
+SHCHF,sirohydrochlorin ferrochelatase,Metabolism of cofactors and vitamins,SCO1553,0.0
+SHK3Dr,shikimate dehydrogenase,Amino acid metabolism,SCO1498,0.0
+SHKK,shikimate kinase,Amino acid metabolism,SCO1495,0.0
+SPMS,spermidine synthase,Amino acid metabolism,SCO3655 or SCO2455,0.0
+SPRMS,spermine synthase,Amino acid metabolism,SCO3655 or SCO2455,0.0
+T2DECAI,trans-2-decenoyl-ACP isomerase,Lipid metabolism,,0.0
+TAGO,Tag O reaction for initiation of teichoic acid,Lipid metabolism,,0.0
+TAGS140,Triacylglycerol synthase (n-C14:0),Lipid metabolism,,0.0
+TAGS150,Triacylglycerol synthase (n-C15:0),Lipid metabolism,,0.0
+TAGS160,Triacylglycerol synthase (n-C16:0),Lipid metabolism,,0.0
+TAGS161,Triacylglycerol synthase (n-C16:1),Lipid metabolism,,0.0
+TAGSai150,Triacylglycerol synthase (ante-iso-C15:0),Lipid metabolism,,0.0
+TAGSai170,Triacylglycerol synthase (ante-iso-C17:0),Lipid metabolism,,0.0
+TAGSi140,Triacylglycerol synthase (iso-C14:0),Lipid metabolism,,0.0
+TAGSi150,Triacylglycerol synthase (iso-C15:0),Lipid metabolism,,0.0
+TAGSi160,Triacylglycerol synthase (iso-C16:0),Lipid metabolism,,0.0
+TAGSi170,Triacylglycerol synthase (iso-C17:0),Lipid metabolism,,0.0
+TECA1S,"glycerol teichoic acid synthesis (no sub, n=25)",Lipid metabolism,,0.0
+TECA2S,"glycerol techoic acid synthesis (D-ala, n=25)",Lipid metabolism,,0.0
+TECA3S,"glycerol teichoic acid synthesis (n=25, glucose sub)",Lipid metabolism,,0.0
+THDPS,tetrahydrodipicolinate succinylase,Amino acid metabolism,SCO1916,0.0
+THRPDC,threonine-phosphate decarboxylase,Metabolism of cofactors and vitamins,SCO1859,0.0
+THRTRS,Threonyl-tRNA synthetase,Biomass and maintenance functions,SCO1531 or SCO3778,0.0
+THZPSN3,thiazole phosphate synthesis,Metabolism of cofactors and vitamins,SCO5486 and SCO2108,0.0
+TMDSf,thymidylate synthase (Flavin-dependent),Nucleotide metabolism,SCO5743,0.0
+TMPK,thiamine-phosphate kinase,Metabolism of cofactors and vitamins,SCO5562,0.0
+TMPPP,thiamine-phosphate diphosphorylase,Metabolism of cofactors and vitamins,SCO2104,0.0
+TRPTRS,Tryptophanyl-tRNA synthetase,Biomass and maintenance functions,SCO3334 or SCO4839,0.0
+TYRL,tyrosine lyase,Metabolism of cofactors and vitamins,SCO2109,0.0
+TYRTA,tyrosine transaminase,Amino acid metabolism,SCO1859 or SCO2053 or SCO3944 or SCO4645 or SCO3658,0.0
+TYRTRS,tyrosyl-tRNA synthetase,Biomass and maintenance functions,SCO1818,0.0
+UAAGDS,"UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimelate synthetase",Lipid metabolism,SCO2089,0.0
+UAG2E,UDP-N-acetylglucosamine 2-epimerase,Carbohydrate metabolism,,0.0
+UAGCVT,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,Carbohydrate metabolism,SCO2949 or SCO5998,0.0
+UAGDP,UDP-N-acetylglucosamine diphosphorylase,Carbohydrate metabolism,SCO3122,0.0
+UAGPT3,UDP-N-acetylglucosamine-N-acetylmuramyl-(pentapeptide)pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,Glycan biosynthesis and metabolism,SCO2084,0.0
+UAMAS,UDP-N-acetylmuramoyl-L-alanine synthetase,Glycan biosynthesis and metabolism,SCO6060,0.0
+UAPGR,UDP-N-acetylenolpyruvoylglucosamine reductase,Carbohydrate metabolism,SCO4643,0.0
+UDCPDP,undecaprenyl-diphosphatase,Glycan biosynthesis and metabolism,SCO1047 or SCO1326 or SCO4133 or SCO6355 or SCO6356 or SCO6511 or SCO7047,0.0
+UDCPDPS,Undecaprenyl diphosphate synthase,Glycan biosynthesis and metabolism,SCO2509,0.0
+UDPG4E,UDPglucose 4-epimerase,Carbohydrate metabolism,SCO2988 or SCO3137 or SCO3326 or SCO3739,0.0
+UGMDDS,"UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine synthetase",Glycan biosynthesis and metabolism,SCO2088,0.0
+UMPK,UMP kinase,Nucleotide metabolism,SCO5626,0.0
+UPP3S,uroporphyrinogen-III synthase,Metabolism of cofactors and vitamins,SCO2958 or SCO3317,0.0
+UPPDC1,uroporphyrinogen decarboxylase (uroporphyrinogen III),Metabolism of cofactors and vitamins,SCO6031,0.0
+VALTRS,Valyl-tRNA synthetase,Biomass and maintenance functions,SCO2615,0.0
+ZNabc,zinc (Zn+2) transport via ABC system,Inorganic Ion Transport and metabolism,(SCO0476 and SCO0475 and SCO0473) or (SCO2506 and SCO2507 and SCO2505),0.0

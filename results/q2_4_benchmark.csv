@@ -1,0 +1,3 @@
+solver,wall_clock_s,n_solutions,error
+glpk,34.74869337491691,1,
+hybrid,93.52709404099733,1,
